@@ -1,0 +1,21 @@
+# Node modules
+node_modules/
+
+# Env files
+.env
+backend/.env
+
+# Logs
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+
+# Build
+dist/
+
+# VSCode
+.vscode/
