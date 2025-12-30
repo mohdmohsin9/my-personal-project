@@ -1,0 +1,21 @@
+{
+  "name": "mohsin-portfolio-api",
+  "version": "1.0.0",
+  "description": "API for Mohd Mohsin portfolio contact form and project data",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "sqlite3": "^5.1.7",
+    "mongodb": "^5.4.0",
+    "dotenv": "^16.1.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
+

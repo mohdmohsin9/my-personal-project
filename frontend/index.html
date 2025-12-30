@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohd Mohsin | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="brand" data-i18n data-en="Mohd Mohsin" data-hi="मोहम्मद मोहसिन">Mohd Mohsin</div>
+    <nav>
+      <a href="#about" data-i18n data-en="About" data-hi="मेरे बारे में">About</a>
+      <a href="#skills" data-i18n data-en="Skills" data-hi="कौशल">Skills</a>
+      <a href="#services" data-i18n data-en="Services" data-hi="सेवाएँ">Services</a>
+      <a href="#projects" data-i18n data-en="Projects" data-hi="प्रोजेक्ट्स">Projects</a>
+      <a href="#contact" data-i18n data-en="Contact" data-hi="संपर्क">Contact</a>
+    </nav>
+    <div class="toggles">
+      <button id="themeToggle" class="pill-btn" aria-label="Toggle theme">🌙</button>
+      <button id="langToggle" class="pill-btn" data-lang="en">EN/HI</button>
+    </div>
+    <div class="social">
+      <a href="https://www.linkedin.com/in/mohd-mohsin-54304b350" target="_blank">LinkedIn</a>
+      <a href="https://www.instagram.com/mohsin_rana05" target="_blank">Instagram</a>
+      <a href="https://api.whatsapp.com/send?phone=+919105996713&text=Hello%20Mohsin" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow" data-i18n data-en="Data Scientist • Full Stack Developer" data-hi="डेटा साइंटिस्ट • फुल-स्टैक डेवलपर">Data Scientist • Full Stack Developer</p>
+        <h1 data-i18n data-en="Hi, I’m Mohd Mohsin." data-hi="नमस्ते, मैं मोहम्मद मोहसिन हूँ।">Hi, I’m Mohd Mohsin.</h1>
+        <p class="lede" data-i18n data-en="I design and build data-driven products end-to-end: analytics, APIs, and delightful UIs." data-hi="मैं डेटा-ड्रिवन प्रोडक्ट एंड-टू-एंड बनाता हूँ: एनालिटिक्स, API, और शानदार UI।">
+          I design and build data-driven products end-to-end: analytics, APIs, and delightful UIs.
+        </p>
+        <div class="cta-row">
+          <a class="btn primary" href="#contact" data-i18n data-en="Hire Me" data-hi="हायर करें">Hire Me</a>
+          <a class="btn ghost" href="#projects" data-i18n data-en="View Projects" data-hi="प्रोजेक्ट्स देखें">View Projects</a>
+          <a class="btn ghost" href="/resume.pdf" download data-i18n data-en="Download Résumé" data-hi="रिज़्यूमे डाउनलोड">Download Résumé</a>
+        </div>
+        <div class="contact-chip">
+          <span>Phone: 9105996713</span>
+          <button id="copyPhone" class="chip-btn">Copy</button>
+          <span>Email: mm9105996713@gmail.com</span>
+          <button id="copyEmail" class="chip-btn">Copy</button>
+        </div>
+      </div>
+      <div class="card highlight">
+        <h3>What I do</h3>
+        <ul>
+          <li>Machine learning pipelines & MLOps</li>
+          <li>API design with Node/Express</li>
+          <li>Modern frontends (React/Vanilla)</li>
+          <li>Deployments on cloud & containers</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="about" class="panel">
+      <div class="panel-header">
+        <h2 data-i18n data-en="About" data-hi="मेरे बारे में">About</h2>
+        <p data-i18n data-en="Data scientist + full-stack developer with a love for clean code and impactful products." data-hi="क्लीन कोड और असरदार प्रोडक्ट्स के लिए जुनूनी डेटा साइंटिस्ट + फुल-स्टैक डेवलपर।">Data scientist + full-stack developer with a love for clean code and impactful products.</p>
+      </div>
+      <div class="panel-grid">
+        <div class="card">
+          <h3 data-i18n data-en="Experience" data-hi="अनुभव">Experience</h3>
+          <p data-i18n data-en="4+ years delivering data products, dashboards, and scalable services." data-hi="4+ साल का अनुभव: डेटा प्रोडक्ट, डैशबोर्ड, और स्केलेबल सर्विसेस।">4+ years delivering data products, dashboards, and scalable services.</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n data-en="Domains" data-hi="डोमेन्स">Domains</h3>
+          <p data-i18n data-en="Fintech, e-commerce, marketing analytics, and B2B SaaS." data-hi="फिनटेक, ई-कॉमर्स, मार्केटिंग एनालिटिक्स, और B2B SaaS।">Fintech, e-commerce, marketing analytics, and B2B SaaS.</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n data-en="Stack" data-hi="टेक स्टैक">Stack</h3>
+          <p data-i18n data-en="Python, SQL, Java, Node.js, React, Docker, cloud services." data-hi="Python, SQL, Java, Node.js, React, Docker, Cloud।">Python, SQL, Java, Node.js, React, Docker, cloud services.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="stats" class="panel">
+      <div class="panel-header">
+        <h2 data-i18n data-en="Impact Snapshots" data-hi="प्रभाव झलकियाँ">Impact Snapshots</h2>
+        <p data-i18n data-en="Quick metrics that show value delivered." data-hi="डिलीवर किए गए वैल्यू को दिखाने वाले त्वरित मैट्रिक्स।">Quick metrics that show value delivered.</p>
+      </div>
+      <div class="stats-grid" id="statsGrid"></div>
+    </section>
+
+    <section id="skills" class="panel">
+      <div class="panel-header">
+        <h2 data-i18n data-en="Skills" data-hi="कौशल">Skills</h2>
+        <p data-i18n data-en="End-to-end delivery: from data to deployment." data-hi="डेटा से लेकर डिप्लॉयमेंट तक एंड-टू-एंड डिलीवरी।">End-to-end delivery: from data to deployment.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h4>Data & ML</h4>
+          <p>Python, Pandas, scikit-learn, TensorFlow, feature stores, MLOps.</p>
+        </div>
+        <div class="skill-card">
+          <h4>Backend</h4>
+          <p>Node.js, Express, REST APIs, auth, SQL/NoSQL, caching.</p>
+        </div>
+        <div class="skill-card">
+          <h4>Frontend</h4>
+          <p>HTML/CSS/JS, React, responsive UI, charts, design systems.</p>
+        </div>
+        <div class="skill-card">
+          <h4>DevOps</h4>
+          <p>Docker, CI/CD, cloud deployments, logging, monitoring.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="panel">
+      <div class="panel-header">
+        <h2 data-i18n data-en="Services" data-hi="सेवाएँ">Services</h2>
+        <p data-i18n data-en="Pick what you need: data, backend, dashboards, or chatbots." data-hi="जो चाहिए चुनें: डेटा, बैकएंड, डैशबोर्ड, या चैटबॉट्स।">Pick what you need: data, backend, dashboards, or chatbots.</p>
+      </div>
+      <div class="services-grid" id="servicesGrid"></div>
+    </section>
+
+    <section id="tools" class="panel">
+      <div class="panel-header">
+        <h2 data-i18n data-en="Tools & Tech I Love" data-hi="टूल्स और टेक">Tools & Tech I Love</h2>
+        <p data-i18n data-en="Battle-tested stack for shipping reliably." data-hi="विश्वसनीय डिलीवरी के लिए आज़माया हुआ स्टैक।">Battle-tested stack for shipping reliably.</p>
+      </div>
+      <div class="tools-row">
+        <span class="pill">Python</span>
+        <span class="pill">Java</span>
+        <span class="pill">Node.js</span>
+        <span class="pill">React</span>
+        <span class="pill">PostgreSQL</span>
+        <span class="pill">MongoDB</span>
+        <span class="pill">Redis</span>
+        <span class="pill">Kafka</span>
+        <span class="pill">Docker</span>
+        <span class="pill">OpenTelemetry</span>
+        <span class="pill">Grafana</span>
+        <span class="pill">AWS</span>
+      </div>
+    </section>
+
+    <section id="experience" class="panel">
+      <div class="panel-header">
+        <h2 data-i18n data-en="Experience Timeline" data-hi="अनुभव टाइमलाइन">Experience Timeline</h2>
+        <p data-i18n data-en="Highlights across data science, backend, and product delivery." data-hi="डेटा साइंस, बैकएंड, और प्रोडक्ट डिलीवरी की मुख्य उपलब्धियाँ।">Highlights across data science, backend, and product delivery.</p>
+      </div>
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <section id="achievements" class="panel">
+      <div class="panel-header">
+        <h2 data-i18n data-en="Achievements & Impact" data-hi="उपलब्धियाँ">Achievements & Impact</h2>
+        <p data-i18n data-en="Proof of value with measurable wins." data-hi="मापनीय सफलताओं के साथ वैल्यू का प्रमाण।">Proof of value with measurable wins.</p>
+      </div>
+      <div class="achievements" id="achievementsGrid"></div>
+    </section>
+
+    <section id="testimonials" class="panel">
+      <div class="panel-header">
+        <h2 data-i18n data-en="Testimonials" data-hi="टेस्टिमोनियल्स">Testimonials</h2>
+        <p data-i18n data-en="What collaborators and clients say." data-hi="सहयोगियों और क्लाइंट्स की राय।">What collaborators and clients say.</p>
+      </div>
+      <div class="testimonials" id="testimonialsGrid"></div>
+    </section>
+
+    <section id="projects" class="panel">
+      <div class="panel-header">
+        <h2 data-i18n data-en="Highlighted Projects" data-hi="चयनित प्रोजेक्ट्स">Highlighted Projects</h2>
+        <p data-i18n data-en="Recent work mixing data science and full-stack skills." data-hi="हाल के प्रोजेक्ट्स जो डेटा साइंस और फुल-स्टैक स्किल्स दिखाते हैं।">Recent work mixing data science and full-stack skills.</p>
+      </div>
+      <div class="projects-grid" id="projectCards">
+        <!-- Cards injected by script.js -->
+      </div>
+    </section>
+
+    <section id="blog" class="panel">
+      <div class="panel-header">
+        <h2 data-i18n data-en="Insights & Articles" data-hi="ब्लॉग/इनसाइट्स">Insights & Articles</h2>
+        <p data-i18n data-en="Thoughts on data, engineering, and product." data-hi="डेटा, इंजीनियरिंग, और प्रोडक्ट पर विचार।">Thoughts on data, engineering, and product.</p>
+      </div>
+      <div class="blog-grid" id="blogGrid"></div>
+    </section>
+
+    <section id="faq" class="panel">
+      <div class="panel-header">
+        <h2 data-i18n data-en="FAQs" data-hi="अक्सर पूछे जाने वाले सवाल">FAQs</h2>
+        <p data-i18n data-en="Common questions before we start working together." data-hi="काम शुरू करने से पहले पूछे जाने वाले सामान्य सवाल।">Common questions before we start working together.</p>
+      </div>
+      <div class="faq-list" id="faqList"></div>
+    </section>
+
+    <section id="cta" class="panel cta-banner">
+      <div>
+        <p class="eyebrow">Available for remote & hybrid</p>
+        <h3 data-i18n data-en="Let’s build something impactful." data-hi="कुछ असरदार बनाते हैं।">Let’s build something impactful.</h3>
+        <p data-i18n data-en="Data + engineering together for measurable results." data-hi="डेटा और इंजीनियरिंग से मापनीय नतीजे।">Data + engineering together for measurable results.</p>
+      </div>
+      <div class="cta-row">
+        <a class="btn primary" href="#contact" data-i18n data-en="Start a Project" data-hi="प्रोजेक्ट शुरू करें">Start a Project</a>
+        <a class="btn ghost" href="/resume.pdf" download data-i18n data-en="Download Résumé" data-hi="रिज़्यूमे डाउनलोड">Download Résumé</a>
+        <a class="btn ghost" href="https://api.whatsapp.com/send?phone=+919105996713&text=Hello%20Mohsin" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+    </section>
+
+    <section id="contact" class="panel contact">
+      <div class="panel-header">
+        <h2 data-i18n data-en="Let’s talk" data-hi="बात करें">Let’s talk</h2>
+        <p data-i18n data-en="Ready for collaborations or freelance? Reach out via phone, email, or WhatsApp." data-hi="कॉलैब या फ्रीलांस के लिए तैयार? फोन, ईमेल, या व्हाट्सऐप पर संपर्क करें।">Ready for collaborations or freelance? Reach out via phone, email, or WhatsApp.</p>
+      </div>
+      <form id="contactForm" class="card form-card">
+        <label>
+          Name
+          <input type="text" name="name" placeholder="Your name" required />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="4" placeholder="How can I help?" required></textarea>
+        </label>
+        <label class="human-check">
+          <input type="checkbox" id="humanCheck" required />
+          <span data-i18n data-en="I am not a robot (simple check)" data-hi="मैं रोबोट नहीं हूँ (सिंपल चेक)">I am not a robot (simple check)</span>
+        </label>
+        <button class="btn primary" type="submit">Send message</button>
+        <p id="formStatus" class="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div data-i18n data-en="© 2025 Mohd Mohsin — Data Scientist & Full Stack Developer" data-hi="© 2025 मोहम्मद मोहसिन — डेटा साइंटिस्ट और फुल-स्टैक डेवलपर">© 2025 Mohd Mohsin — Data Scientist & Full Stack Developer</div>
+    <div class="social">
+      <a href="https://www.linkedin.com/in/mohd-mohsin-54304b350" target="_blank">LinkedIn</a>
+      <a href="https://www.instagram.com/mohsin_rana05" target="_blank">Instagram</a>
+      <a href="https://api.whatsapp.com/send?phone=+919105996713&text=Hello%20Mohsin" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    </div>
+  </footer>
+
+  <div class="floating-cta">
+    <a class="pill-btn" href="https://api.whatsapp.com/send?phone=+919105996713&text=Hello%20Mohsin" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    <a class="pill-btn" href="tel:+919105996713">Call</a>
+    <a class="pill-btn" href="#contact">Contact</a>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
+
